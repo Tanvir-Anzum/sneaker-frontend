@@ -1,0 +1,126 @@
+.hero {
+  position: relative;
+  min-height: 600px;
+  background-color: #f7f7f5;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 0 80px;
+}
+
+.hero-tag {
+  background-color: #f0f0f0;
+  color: #cc0000;
+  padding: 6px 16px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  border: 1px solid #e0e0e0;
+}
+
+.hero-text h1 {
+  font-size: 72px;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  margin: 20px 0;
+  letter-spacing: 1px;
+}
+
+.hero-text h1 span {
+  color: #cc0000;
+}
+
+.hero-text p {
+  font-size: 16px;
+  color: #777777;
+  max-width: 400px;
+  line-height: 1.8;
+  margin-bottom: 36px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+}
+
+.hero-btn-primary {
+  background-color: #cc0000;
+  color: #ffffff;
+  border: none;
+  padding: 14px 36px;
+  border-radius: 4px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+}
+
+.hero-btn-primary:hover {
+  background-color: #aa0000;
+  transform: translateY(-2px);
+}
+
+.hero-btn-secondary {
+  background-color: transparent;
+  color: #111111;
+  border: 1.5px solid #cccccc;
+  padding: 14px 36px;
+  border-radius: 4px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+}
+
+.hero-btn-secondary:hover {
+  border-color: #111111;
+  transform: translateY(-2px);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 0 80px;
+}
+
+.hero-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.hero-text p {
+  font-size: 16px;
+  color: #777777;
+  max-width: 480px;
+  line-height: 1.8;
+  margin-bottom: 36px;
+  text-align: center;
+}
+.hero {
+  position: relative;
+  min-height: 600px;
+  background-color: #fdf5f5;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #f0e0e0;
+}
+

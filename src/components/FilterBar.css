@@ -1,0 +1,117 @@
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 1.5rem 2rem;
+  align-items: center;
+  background: #ffffff;
+  border: 1px solid #e5e5e5;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.filter-input {
+  padding: 0.65rem 1rem;
+  border: 1.5px solid #e5e5e5;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  background: #f8fafc;
+  color: #111;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.filter-input:focus {
+  border-color: #0096c7;
+  box-shadow: 0 0 0 3px rgba(0, 150, 199, 0.1);
+}
+
+.filter-input:first-child {
+  flex: 1;
+  min-width: 220px;
+}
+
+.filter-price {
+  width: 120px;
+}
+
+.filter-select {
+  padding: 0.65rem 1rem;
+  border: 1.5px solid #e5e5e5;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  background: #f8fafc;
+  color: #111;
+  outline: none;
+  cursor: pointer;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.filter-select:focus {
+  border-color: #0096c7;
+  box-shadow: 0 0 0 3px rgba(0, 150, 199, 0.1);
+}
+
+.filter-reset {
+  padding: 0.65rem 1.5rem;
+  background: transparent;
+  border: 1.5px solid #e5e5e5;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  color: #555;
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.filter-reset:hover {
+  border-color: #f85149;
+  color: #f85149;
+  background: rgba(248, 81, 73, 0.08);
+}
+
+body.dark .filter-bar {
+  background: #22272e;
+  border: 1px solid #373e47;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+}
+
+body.dark .filter-input,
+body.dark .filter-select {
+  background: #2d333b;
+  border-color: #373e47;
+  color: #e6edf3;
+}
+
+body.dark .filter-input::placeholder {
+  color: #545d68;
+}
+
+body.dark .filter-input:focus {
+  border-color: #bc8cff;
+  box-shadow: 0 0 0 3px rgba(188, 140, 255, 0.15);
+}
+
+body.dark .filter-select:focus {
+  border-color: #58a6ff;
+  box-shadow: 0 0 0 3px rgba(88, 166, 255, 0.15);
+}
+
+body.dark .filter-select option {
+  background: #22272e;
+  color: #e6edf3;
+}
+
+body.dark .filter-reset {
+  border-color: #373e47;
+  color: #8b949e;
+  background: transparent;
+}
+
+body.dark .filter-reset:hover {
+  border-color: #f85149;
+  color: #f85149;
+  background: rgba(248, 81, 73, 0.1);
+}
